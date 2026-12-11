@@ -28,7 +28,7 @@ const topics={
     en:{title:'Galvanizing Plants Knowledge Hub',keyword:'hot-dip galvanizing plants',description:'Technical guidance on complete hot-dip galvanizing lines, ISO 1461, coating thickness, process equipment, lifecycle cost and supplier evaluation.'},
     tr:{title:'Galvaniz Tesisleri Bilgi Merkezi',keyword:'sıcak daldırma galvaniz tesisleri',description:'Komple sıcak daldırma galvaniz hatları, ISO 1461, kaplama kalınlığı, proses ekipmanları, yaşam döngüsü maliyeti ve tedarikçi değerlendirme rehberleri.'},
     ar:{title:'مركز معرفة مصانع الجلفنة',keyword:'مصانع الجلفنة بالغمس الساخن',description:'إرشادات فنية لخطوط الجلفنة الكاملة ومعيار ISO 1461 وسماكة الطلاء ومعدات العملية وتكلفة دورة الحياة وتقييم الموردين.'},
-    articles:[['ISO 1461: Coating Thickness & Service Life','/vorqa-blog/iso-1461-galvaniz-kaplama-kalinligi-2026-04-22.html'],['Galvanizing vs Paint: Lifecycle Cost','/vorqa-blog/galvaniz-boya-kaplama-yasam-dongusu-maliyeti-2026-06-25.html']]
+    articles:[['LOCAL_SCOPE','LOCAL_SCOPE'],['ISO 1461: Coating Thickness & Service Life','/vorqa-blog/iso-1461-galvaniz-kaplama-kalinligi-2026-04-22.html'],['Galvanizing vs Paint: Lifecycle Cost','/vorqa-blog/galvaniz-boya-kaplama-yasam-dongusu-maliyeti-2026-06-25.html']]
   },
   'waste-to-energy':{
     slugs:{en:'waste-to-energy',tr:'atiktan-enerji',ar:'waste-to-energy'},
@@ -59,7 +59,7 @@ const hubUrl=(key,lang)=>`${SITE}${paths[lang].base}${topics[key].slugs[lang]}/`
 function page(topicKey,lang){
  const topic=topics[topicKey]; const t=topic[lang]; const u=ui[lang]; const p=paths[lang]; const canonical=hubUrl(topicKey,lang); const dir=lang==='ar'?'rtl':'ltr';
  const alternates=['tr','en','ar'].map(l=>`<link rel="alternate" hreflang="${l}" href="${hubUrl(topicKey,l)}">`).join('')+`<link rel="alternate" hreflang="x-default" href="${hubUrl(topicKey,'en')}">`;
- const articleLinks=topic.articles.map(([label,href])=>{const url=href==='LOCAL_CONCRETE'?`${p.base}beton-santrali-kapasite-hesaplama-2026-05-10/`:href;return `<a data-ga="academy_hub_to_article" href="${url}">${esc(label)}</a>`}).join('');
+ const articleLinks=topic.articles.map(([label,href])=>{if(href==='LOCAL_SCOPE'){const al=lang==='ar'?'ar':'en';const title=lang==='ar'?'مقارنة عروض تحديث خطوط الجلفنة':lang==='tr'?'Galvaniz modernizasyon teklifleri: kapsam matrisi (İngilizce makale)':'Comparing galvanizing modernization offers';return `<a data-ga="academy_hub_to_article" href="/${al}/academy/galvanizing-modernization-scope-interface-matrix-2026-12-11/">${esc(title)}</a>`}const url=href==='LOCAL_CONCRETE'?`${p.base}beton-santrali-kapasite-hesaplama-2026-05-10/`:href;return `<a data-ga="academy_hub_to_article" href="${url}">${esc(label)}</a>`}).join('');
  const related=Object.keys(topics).filter(k=>k!==topicKey).map(k=>`<a data-ga="academy_hub_to_hub" href="${paths[lang].base}${topics[k].slugs[lang]}/">${esc(topics[k][lang].title)}</a>`).join('');
  const schema={"@context":"https://schema.org","@type":"WebPage",name:t.title,url:canonical,description:t.description,inLanguage:lang,isPartOf:{"@type":"WebSite",name:'VORQA Global',url:SITE+'/'},about:{"@type":"Thing",name:t.keyword},publisher:{"@type":"Organization",name:'VORQA Global',url:SITE+'/'}};
  const breadcrumb={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:u.home,item:SITE+p.home},{"@type":"ListItem",position:2,name:u.academy,item:SITE+p.base},{"@type":"ListItem",position:3,name:t.title,item:canonical}]};
