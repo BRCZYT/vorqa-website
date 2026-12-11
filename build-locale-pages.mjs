@@ -1,3 +1,4 @@
+import social from './shared/social-links.cjs';
 import fs from 'fs';
 import * as cheerio from 'cheerio';
 import {applyIndustryHome,buildIndustries} from './build-industry-pages.mjs';
@@ -225,8 +226,10 @@ for (const file of Object.keys(SLUGS)) {
     const outPath = pathFor(lang, file);
     const outDir = '.' + outPath; // e.g. ./en/about/
     fs.mkdirSync(outDir, { recursive: true });
-    fs.writeFileSync(outDir + 'index.html', '<!DOCTYPE html>\n' + $.html());
+    fs.writeFileSync(outDir + 'index.html', social.withSocialLinks('<!DOCTYPE html>\n' + $.html()));
     console.log('wrote', outDir + 'index.html');
   }
 }
 buildIndustries();
+
+social.wireStaticSite(process.cwd());

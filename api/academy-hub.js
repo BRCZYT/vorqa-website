@@ -1,3 +1,4 @@
+import social from '../shared/social-links.cjs';
 const SITE='https://www.vorqaglobal.com';
 
 const topics={
@@ -71,5 +72,5 @@ export default function handler(req,res){
  if(!['en','tr','ar'].includes(lang)||!topics[topicKey]) return res.status(404).send('Not found');
  res.setHeader('Content-Type','text/html; charset=utf-8');
  res.setHeader('Cache-Control','public, max-age=0, s-maxage=86400, stale-while-revalidate=604800');
- return res.status(200).send(page(topicKey,lang));
+ return res.status(200).send(social.withSocialLinks(page(topicKey,lang)));
 }
