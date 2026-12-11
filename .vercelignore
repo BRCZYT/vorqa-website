@@ -51,3 +51,6 @@ images/dönüşüm/Waste-to-Energy.png
 !package.json
 !package-lock.json
 !api/vorqa_truth.json
+
+# Local regression checks are not public site content.
+verify-web-social.cjs
