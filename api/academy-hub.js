@@ -14,14 +14,14 @@ const topics={
     en:{title:'Project Supply & Coordination',keyword:'project supply and coordination',description:'Methods for multi-supplier project purchasing, documentation, quality, schedule, logistics and delivery coordination from requirement to site.'},
     tr:{title:'Proje Tedariği & Koordinasyon',keyword:'proje tedariği ve koordinasyon',description:'Çok tedarikçili projelerde satınalma, dokümantasyon, kalite, termin, lojistik ve sahaya teslim koordinasyonu için uygulama rehberleri.'},
     ar:{title:'توريد المشاريع والتنسيق',keyword:'توريد المشاريع والتنسيق',description:'إرشادات عملية لإدارة الشراء متعدد الموردين والتوثيق والجودة والجدول واللوجستيات والتسليم من المتطلب حتى الموقع.'},
-    articles:[['EPC Management: Earned Value & Risk','/vorqa-blog/epc-yonetimi-kazanilmis-deger-risk-2026-01-28.html'],['EPC-F Model and AI','/vorqa-blog/enerji-sektorunde-epc-f-modeli-ve-yapay-zeka-gelecegin-projelerin-2026-05-28.html']]
+    articles:[['EPC: Scope, Earned Value & Procurement Tracking','/vorqa-blog/epc-yonetimi-kazanilmis-deger-risk-2026-01-28.html'],['EPC-F Model and AI','/vorqa-blog/enerji-sektorunde-epc-f-modeli-ve-yapay-zeka-gelecegin-projelerin-2026-05-28.html']]
   },
   'concrete-plants':{
     slugs:{en:'concrete-plants',tr:'beton-santralleri',ar:'concrete-plants'},
     en:{title:'Concrete Plants Knowledge Hub',keyword:'concrete batching plants',description:'Technical decision guides for capacity, mobile vs stationary configuration, component selection, RFQ preparation and supplier comparison for concrete batching plants.'},
     tr:{title:'Beton Santralleri Bilgi Merkezi',keyword:'beton santralleri',description:'Beton santrallerinde kapasite, mobil-sabit seçim, ekipman konfigürasyonu, RFQ hazırlama ve tedarikçi karşılaştırmasına yönelik teknik karar rehberleri.'},
     ar:{title:'مركز معرفة محطات الخرسانة',keyword:'محطات خلط الخرسانة',description:'أدلة قرار فنية للسعة واختيار المحطة المتنقلة أو الثابتة وإعداد طلب العرض ومقارنة الموردين لمحطات خلط الخرسانة.'},
-    articles:[['Concrete Plant Capacity Calculation','LOCAL_CONCRETE'],['Mobile vs Stationary Concrete Plant ROI','/vorqa-blog/mobil-sabit-beton-santrali-roi-2026-02-14.html']]
+    articles:[['Concrete Plant Capacity Calculation','LOCAL_CONCRETE'],['Mobile vs Stationary: Comparing Offer Scope','/vorqa-blog/mobil-sabit-beton-santrali-roi-2026-02-14.html']]
   },
   'galvanizing-plants':{
     slugs:{en:'galvanizing-plants',tr:'galvaniz-tesisleri',ar:'galvanizing-plants'},
@@ -74,3 +74,4 @@ export default function handler(req,res){
  res.setHeader('Cache-Control','public, max-age=0, s-maxage=86400, stale-while-revalidate=604800');
  return res.status(200).send(social.withSocialLinks(page(topicKey,lang)));
 }
+
