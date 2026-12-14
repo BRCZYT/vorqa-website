@@ -1,0 +1,79 @@
+{
+  "logo": "brand_assets/vorqa_logo_white_cropped.png",
+  "scenes": {
+    "retrofit": [
+      {
+        "path": "brand_assets/vorqa-galvanizing-600.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/line-handling.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/kettle.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/furnace.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/line-handling.jpg"
+      }
+    ],
+    "energie_mesure": [
+      {
+        "path": "brand_assets/video-galvaniz/burner-detail.jpg"
+      },
+      {
+        "path": "brand_assets/vorqa-galvanizing-600.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/controls.jpg",
+        "vertical": [
+          0.4,
+          0.5
+        ],
+        "horizontal": [
+          0.5,
+          0.54
+        ]
+      },
+      {
+        "path": "brand_assets/video-galvaniz/duct.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/furnace.jpg"
+      }
+    ],
+    "iso_1461": [
+      {
+        "path": "brand_assets/video-galvaniz/line-handling.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/kettle.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/coating.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/finished-parts.jpg"
+      },
+      {
+        "path": "brand_assets/video-galvaniz/coating.jpg"
+      }
+    ]
+  },
+  "source_pages": {
+    "line-handling": 42,
+    "kettle": 66,
+    "furnace": 46,
+    "burner-detail": 47,
+    "duct": 59,
+    "controls": 47,
+    "coating": 48,
+    "finished-parts": 50
+  },
+  "source_rights": "Equipment photography from the brand asset and the cleared partner source. Internal source and page mapping are retained with VORQA operations. The ISO laboratory scenes use photographs of coated parts for context.",
+  "original_site_asset": "brand_assets/vorqa-galvanizing-600.jpg; matching plant image in source PDF p.24",
+  "source_photo_index": {
+    "controls": 4
+  }
+}

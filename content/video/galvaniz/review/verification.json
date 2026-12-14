@@ -1,0 +1,110 @@
+[
+  {
+    "file": "vorqa-retrofit-fr-vertical.mp4",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "05c4f3e72c09ce6bff3a28720cc0179f1e059aff5005165aba6db44da14e5da2"
+  },
+  {
+    "file": "vorqa-retrofit-fr-horizontal.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "e062e9767a20919ff38ea19ae952f3f8aca5efcdb51fe01ccc7d0aad28d37d09"
+  },
+  {
+    "file": "vorqa-retrofit-en-vertical.mp4",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "488826227b52ef40340ea416a3a85835da6447407b5230a154d38aea93d2f9a2"
+  },
+  {
+    "file": "vorqa-retrofit-en-horizontal.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "55dea814d1ec9f631156b770da6c7f162b5793f825d926835e8f4b7ac053227f"
+  },
+  {
+    "file": "vorqa-energie_mesure-fr-vertical.mp4",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "6cfe57c1144c0d7827ce46073f42ab4ab6ec8e3ee7e7dd8835b25b90bcb4d099"
+  },
+  {
+    "file": "vorqa-energie_mesure-fr-horizontal.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "de02905814f7b329ba240f78f4d190123b33855a4849d8e44397530de905eb12"
+  },
+  {
+    "file": "vorqa-energie_mesure-en-vertical.mp4",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "056df98b518279bd19a2364c1f01562c6543e56e3a65f630448e39eaf027b646"
+  },
+  {
+    "file": "vorqa-energie_mesure-en-horizontal.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "bb59894b5796e4f273f8e8714843b35a1547535878502392f4a9415861e8fbbf"
+  },
+  {
+    "file": "vorqa-iso_1461-fr-vertical.mp4",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "368e7d4137dcb27b932c5126c9ce6750c3fbb549d3c9717c8ce6b6b5eb23e4b2"
+  },
+  {
+    "file": "vorqa-iso_1461-fr-horizontal.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "de60ba38e96892546e7fc240e12ee8259c6ccca01795611710af0f7bdc4be594"
+  },
+  {
+    "file": "vorqa-iso_1461-en-vertical.mp4",
+    "width": 1080,
+    "height": 1920,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "00484b85981dc622c92a28d38529fc058a55ac5dc4a61aa934a872e129880b82"
+  },
+  {
+    "file": "vorqa-iso_1461-en-horizontal.mp4",
+    "width": 1920,
+    "height": 1080,
+    "seconds": 30.0,
+    "frames": 720,
+    "audio_peak_db": -4.8,
+    "sha256": "3c034a214848f350f0a6604af4e210eb2f8f8a386f7214b2d76e4d4024983e91"
+  }
+]
