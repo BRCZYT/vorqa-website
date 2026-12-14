@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VORQA | Galvaniz videoları</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a1824;color:#eff5fa;font:16px/1.5 system-ui}main{max-width:1180px;margin:auto;padding:44px 22px}h1{font-size:clamp(2rem,5vw,4rem);margin:10px 0;line-height:1.05}small{color:#9bc8e9}h2{margin:0 0 15px}p{color:#bfd0dd}section{padding:26px 0;border-top:1px solid #38546b;margin-top:26px}a{color:#b7dfff}video{width:100%;max-height:460px;background:#08131c;border-radius:10px}.videos{display:grid;grid-template-columns:minmax(130px,0.7fr) minmax(220px,1.3fr);gap:18px}.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:10px}@media(max-width:600px){.videos{grid-template-columns:1fr}main{padding:25px 16px}}
+</style>
+<main>
+<small>VORQA GLOBAL SUPPLY · İNCELEME SÜRÜMÜ</small>
+<h1>Galvaniz video serisi</h1>
+<p>Üç konu. Her biri 30 saniye. Fransızca ve İngilizce, dikey ve yatay.</p>
+<p><a href="review/galvaniz-fr-scenes.jpg">Fransızca sahne panosu</a> · <a href="review/galvaniz-en-scenes.jpg">İngilizce sahne panosu</a></p>
+<div id="topics"></div>
+</main>
+<script>
+const topics = [['retrofit','Hat modernizasyonu'],['energie_mesure','Enerji verimliliği ve ölçüm'],['iso_1461','Kaplama kontrolü · ISO 1461']];
+const path = (topic,lang,format) => `mp4/vorqa-${topic}-${lang}-${format}.mp4`;
+for(const [topic,title] of topics) {
+  const section=document.createElement('section');
+  section.innerHTML=`<h2>${title}</h2><div class="videos"><div><small>FR · 9:16</small><video controls preload="none" src="${path(topic,'fr','vertical')}"></video></div><div><small>FR · 16:9</small><video controls preload="none" src="${path(topic,'fr','horizontal')}"></video></div></div><div class="links"><a href="${path(topic,'en','vertical')}">EN · 9:16 MP4</a><a href="${path(topic,'en','horizontal')}">EN · 16:9 MP4</a></div>`;
+  document.querySelector('#topics').append(section);
+}
+</script></html>
