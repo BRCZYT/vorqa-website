@@ -123,3 +123,21 @@ html[dir="rtl"] #hero .hero-h1 .line3{font-family:var(--home-opening-ar-font);le
 .vorqa-social-link:hover{color:var(--industry-white);transform:translateY(var(--social-lift))}
 .vorqa-social-link:focus-visible{outline:var(--industry-focus);outline-offset:var(--industry-s)}
 .vorqa-social-link:active{transform:scale(var(--social-active))}
+
+/* Market access — editorial callout, scoped to About only */
+#about .market-access{position:relative;isolation:isolate;overflow:visible;margin-block:clamp(24px,4vw,44px) 24px;padding:clamp(24px,3vw,42px);padding-inline-end:clamp(24px,4vw,52px);background:linear-gradient(125deg,#0a2540 0%,#123f61 100%);color:#fff;border-inline-start:4px solid #e87722;border-radius:2px 18px 18px 2px;box-shadow:0 15px 34px rgba(10,37,64,.15)}
+#about .market-access::after{content:"";position:absolute;inset-block-start:-10px;inset-inline-end:-10px;width:52px;height:52px;border-block-start:2px solid #e87722;border-inline-end:2px solid #e87722;pointer-events:none}
+#about .market-access .market-tag{display:block;font-family:'JetBrains Mono Variable','Noto Sans Arabic Variable',monospace;font-size:clamp(10px,1vw,12px);letter-spacing:.11em;color:#ffc18c;margin-block-end:17px}
+#about .market-access h3{font-family:'Sora Variable','Noto Sans Arabic Variable',sans-serif;font-size:clamp(24px,2.8vw,43px);font-weight:650;line-height:1.18;letter-spacing:-.035em;margin:0;color:#fff}
+#about .market-access h3 span{display:block}
+#about .market-access h3 .market-accent{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-style:italic;color:#ffb578;margin-block-start:6px;font-size:1.13em}
+#about .market-access p{font-family:'Manrope Variable','Noto Sans Arabic Variable',sans-serif;font-size:clamp(14px,1.15vw,17px);line-height:1.65;color:#e0edf7;margin-block:18px 0}
+#about .about-process-cta .market-cta{display:inline-flex;align-items:center;justify-content:center;gap:.7em;background:#e87722;color:#0a2540;border:1px solid #e87722;text-decoration:none;font-weight:700;white-space:normal;line-height:1.5;text-align:center;position:relative;z-index:2;pointer-events:auto}
+#about .about-process-cta .market-cta:hover{background:#ffab64;color:#0a2540;border-color:#ffab64}
+#about .about-process-cta a:focus-visible{outline:3px solid #2874b2;outline-offset:4px}
+html[dir="rtl"] #about .market-access{border-radius:18px 2px 2px 18px}
+html[dir="rtl"] #about .market-access h3,html[dir="rtl"] #about .market-access h3 .market-accent{font-family:'Noto Naskh Arabic','Noto Sans Arabic Variable',sans-serif;font-style:normal;letter-spacing:0;line-height:1.4}
+html[dir="rtl"] #about .market-tag{letter-spacing:0}
+html[dir="rtl"] #about .market-arrow{transform:scaleX(-1)}
+@media(min-width:1000px){#about .market-access{margin-inline-start:-16px;margin-inline-end:-12px}}
+@media(max-width:600px){#about .market-access{padding:23px 20px;margin-inline:0}#about .market-access::after{inset-inline-end:-5px}#about .about-process-cta{align-items:stretch}#about .about-process-cta .market-cta{max-width:100%}}
