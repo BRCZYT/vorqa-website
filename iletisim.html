@@ -425,6 +425,7 @@ html[dir="rtl"] .hdg-ar-fix{letter-spacing:normal;text-transform:none}
             <option data-i18n="form.sector.opt4">Kırma &amp; Eleme Tesisleri</option>
             <option data-i18n="form.sector.opt5">Endüstriyel Tedarik Grupları</option>
             <option data-i18n="form.sector.opt6">Genel Bilgi</option>
+            <option value="manufacturer-distributor" data-i18n="form.sector.manufacturer">Üreticiyim / Distribütör arıyorum</option>
           </select>
         </div>
         <div>
@@ -542,6 +543,7 @@ const T={
   "form.sector.opt3": "Atık-Enerji Dönüşüm Tesisleri",
   "form.sector.opt4": "Kırma & Eleme Tesisleri",
   "form.sector.opt5": "Endüstriyel Tedarik Grupları",
+  "form.sector.manufacturer": "Üreticiyim / Distribütör arıyorum",
   "form.sector.opt6": "Genel Bilgi",
   "form.msg.lbl": "Mesajınız",
   "form.msg.ph": "Projenizi kısaca anlatın — kapasite, lokasyon, bütçe aralığı veya diğer gereksinimlerinizi belirtin.",
@@ -593,6 +595,7 @@ const T={
   "form.sector.opt3": "Waste-to-Energy Plants",
   "form.sector.opt4": "Crushing & Screening Plants",
   "form.sector.opt5": "Industrial Supply Groups",
+  "form.sector.manufacturer": "I am a manufacturer / Looking for a distributor",
   "form.sector.opt6": "General Information",
   "form.msg.lbl": "Requirement / Project Details",
   "form.msg.ph": "Briefly describe your project — capacity, location, budget or other requirements.",
@@ -644,6 +647,7 @@ const T={
   "form.sector.opt3": "منشآت تحويل النفايات إلى طاقة",
   "form.sector.opt4": "منشآت التكسير والغربلة",
   "form.sector.opt5": "مجموعات التوريد الصناعي",
+  "form.sector.manufacturer": "أنا مصنّع / أبحث عن موزّع",
   "form.sector.opt6": "معلومات عامة",
   "form.msg.lbl": "تفاصيل الطلب / المشروع",
   "form.msg.ph": "صف مشروعك باختصار — السعة، الموقع، نطاق الميزانية أو المتطلبات الأخرى.",
@@ -656,6 +660,10 @@ const T={
   "ad.val": "أنقرة، تركيا"
 }
 };
+if(new URLSearchParams(location.search).get('intent') === 'manufacturer') {
+  const manufacturerOption=document.querySelector('#ct-sector option[value="manufacturer-distributor"]');
+  if(manufacturerOption) document.getElementById('ct-sector').value='manufacturer-distributor';
+}
 function setLang(l){
   const t=T[l];if(!t)return;
   document.documentElement.lang=l;
