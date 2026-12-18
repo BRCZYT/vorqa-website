@@ -39,7 +39,8 @@ images/galvaniz/galvapro-Ek-2.pdf
 
 # Galvanizing video production assets and review exports.
 content/video/
-brand_assets/video-galvaniz/
+brand_assets/video-galvaniz/*
+!brand_assets/video-galvaniz/kettle.jpg
 
 # Waste-to-Energy card image: only the optimized waste-to-energy.jpg is
 # used live. The source PNG (unused, 2.2MB) stays out of the deploy.
